@@ -4,8 +4,8 @@ Ein privater Messenger nur für eingeladene Mitglieder. Web-App, die man sich
 ohne App Store aufs Handy oder den Rechner installiert. Alle Chats sind
 Ende-zu-Ende-verschlüsselt.
 
-Dieses Verzeichnis ist ein eigenständiges Projekt und hat mit dem Rest des
-Repositorys nichts zu tun. Es kann jederzeit in ein eigenes Repository umziehen.
+Eigenständiges Projekt: Die App liegt in `messenger/`, die Klick-Vorschau als
+fertige Webseite in `docs/`.
 
 ## Was drin ist
 
@@ -186,7 +186,7 @@ Die Beispielwelt liegt in `src/demo/`.
 `node scripts/demo-site.mjs` (nach dem Vorschau-Build) legt die Vorschau als
 kleine Webseite in `../docs` ab. Auf GitHub unter Settings → Pages als Quelle
 den Branch und den Ordner `/docs` wählen, dann ist sie unter
-`https://<name>.github.io/JARV/` erreichbar und lässt sich in Safari über
+`https://<name>.github.io/kimbo/` erreichbar und lässt sich in Safari über
 Teilen → „Zum Home-Bildschirm“ wie eine App ablegen, auch getarnt. Es bleiben
 Beispieldaten: nichts wird gesendet.
 
